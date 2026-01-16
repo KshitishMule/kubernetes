@@ -1,0 +1,7 @@
+# Vim swap files
+*.swp
+*.swo
+*.tmp
+
+# Ignore nested repos
+django-notes-app/
